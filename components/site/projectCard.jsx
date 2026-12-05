@@ -8,7 +8,7 @@ import type from "./type.module.css";
 import style from "./projectCard.module.css";
 
 // A tall card with the project's screenshot filling the background and the text set over its lower edge.
-export function FeaturedProjectCard({project: {title, kicker, description, image, icon, href}}) {
+export function FeaturedProjectCard({project: {title, kicker, description, image, icon, href, cta}}) {
     return (
         <ExternalLink href={href} className={cx(style.featured, lift)}>
             {/* A real image (not a CSS background) so it lazy-loads; it's well below the fold. */}
@@ -17,6 +17,12 @@ export function FeaturedProjectCard({project: {title, kicker, description, image
             <span className={cx(type.kickerSmall, type.accent)}>{kicker}</span>
             <span className={style.featuredTitle}>{title}</span>
             <span className={style.featuredDescription}>{description}</span>
+            {cta ? (
+                <span className={cx(type.accent, style.featuredCta)}>
+                    {cta}
+                    <Icon name="arrow-up-right" size={14}/>
+                </span>
+            ) : null}
         </ExternalLink>
     );
 }
