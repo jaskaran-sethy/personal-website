@@ -26,7 +26,7 @@
     h1 { font-size: 24pt; font-weight: bold; line-height: 1; margin-bottom: 4pt; }
     .contact { font-size: 14pt; padding-bottom: 5pt; border-bottom: 1.4pt solid #000; }
     h2 {
-        margin: 18pt 0 4pt;
+        margin: 16pt 0 4pt;
         padding-bottom: 1.5pt;
         border-bottom: 0.9pt solid #000;
         font-size: 11.6pt;
@@ -48,43 +48,33 @@
     <h1>Jaskaran Sethy</h1>
     <p class="contact"><a href="https://jaskaransethy.com">jaskaransethy.com</a> | <a href="https://www.linkedin.com/in/jaskaran-sethy/">LinkedIn</a></p>
 
-    <h2>Education</h2>
-    <div class="entry">
-        <div class="row"><span class="org">IIT Roorkee</span><span class="when">May 2022</span></div>
-        <div class="row"><span class="role">Bachelor of Technology, Biotechnology</span></div>
-        <ul>
-            <li><b>CGPA: 9.123,</b> Departmental Gold Medalist</li>
-            <li><b>Thesis Project</b>: Predicting the function of hypothetical proteins using Machine Learning</li>
-            <li><b>Relevant Courses:</b> Data Structures, Computer Programming, Bioinformatics</li>
-        </ul>
-    </div>
-    <div class="entry">
-        <div class="row"><span class="org">St. Columba’s School</span><span class="when">Mar 2018</span></div>
-        <div class="row"><span class="role">Intermediate (Class XII)</span><span class="where">New Delhi</span></div>
-        <ul>
-            <li><b>Grade: 96%</b></li>
-        </ul>
-    </div>
-
     <h2>Work Experience</h2>
     <div class="entry">
         <div class="row"><span class="org">Armor</span><span class="when">Sep 2026 – Present</span></div>
-        <div class="row"><span class="role">Data Science &amp; Software</span></div>
+        <div class="row"><span class="role">Software Engineer</span></div>
         <ul>
             <li><b>Armor Overview:</b> a SEBI-registered investment adviser backed by South Park Commons, Google for
-                Startups and NVIDIA Inception, trusted by 1,000+ Indians to plan and grow their wealth.</li>
-            <li>Building the data pipelines behind Armor’s wealth analytics, bringing users’ holdings, market feeds and
-                corporate actions into one continuously updated picture of their finances.</li>
-            <li>Developing the analytics that turn that data into each user’s Armor Score and portfolio insights.</li>
+                Startups and NVIDIA Inception, with 1,000+ users. Early engineer across data, platform and product:
+                authored ~70% of merged PRs in the core app and shipped most production releases since joining.</li>
+            <li>Designed and built <b>Data API v2</b> from scratch: declarative resources, a filter language that compiles
+                to both the Django ORM and pandas, typed Python and TypeScript SDKs published from CI, and MCP tools for
+                AI agents. It became the standard interface the trading and app teams build on.</li>
+            <li>Built market-data pipelines for NSE/BSE corporate actions (split- and bonus-adjusted prices), mutual
+                funds, PMS, SIFs, AIFs, IPOs, bonds and T-bills, with resumable runs, retries with backoff and alerts on
+                silent failures.</li>
+            <li>Took deploys from manual to one command, with blue-green backend deploys and mobile over-the-air updates
+                that ship only when the app needs them; set up CI and Datadog monitoring and alerting from scratch in
+                both codebases, and a read-only API service on a least-privilege database role.</li>
+            <li>Built cross-platform event tracking with a transactional outbox and identity merging, and in-house Google
+                Ads and Meta conversion reporting that replaced a paid attribution vendor.</li>
+            <li>Led the Armor Ultra redesign, the Armor Score web flow, and SEO pages for stocks, funds, IPOs, PMS and AIFs.</li>
         </ul>
     </div>
     <div class="entry">
         <div class="row"><span class="org">Sprinklr</span><span class="when">Jul 2022 – Dec 2023</span></div>
         <div class="row"><span class="role">Data Scientist</span><span class="where">Hybrid</span></div>
         <ul>
-            <li><b>Sprinklr Overview:</b> a $1.86B market cap, AI-powered Customer Experience Management (CXM) platform
-                with $796M in revenue, serving 1,700 clients across marketing, social media, and customer service to
-                deliver human experiences at scale.</li>
+            <li><b>Sprinklr Overview:</b> an AI-powered customer experience platform (NYSE: CXM) serving 1,700 enterprises.</li>
             <li>Boosted Product Insights ARR from $1M to $3M+ by enabling enterprise clients (e.g., Samsung, Amazon,
                 Wells Fargo) to extract actionable insights from customer feedback; increasing NLP model accuracy (F1
                 from 60% to 80%+) across tasks like NER and sentiment analysis by finetuning and quantizing
@@ -93,23 +83,32 @@
                 eliminating 200+ hours of manual tagging and streamlining product data organization.</li>
             <li>Built a self-service AutoML platform on Streamlit enabling product teams to train, test and deploy
                 models independently, saving 60+ developer hours per month.</li>
-            <li>Reduced Docker build times by 50% through image thinning and hardening; enhanced monitoring by
-                integrating health probes into Grafana success-rate dashboards.</li>
-            <li>Optimized Kafka-based integration of Product Insight services and improved HTTP-based response times,
-                achieving 100ms P95 latency across 100M+ daily messages and reducing server costs by $2K/month.</li>
+            <li>Cut P95 latency to 100ms across 100M+ daily Kafka messages and saved $2K/month in server costs by
+                optimizing the Product Insights integration; halved Docker build times through image thinning and
+                hardening.</li>
             <li>Handled on-call rotations for all ML services, resolving critical incidents and deployment issues to
                 maintain 99.999% availability and ensure uninterrupted customer experience for Fortune 500 clients.</li>
             <li>Mentored two junior engineers on NLP pipeline design, containerization and documentation best practices.</li>
         </ul>
     </div>
 
-    <h2>Certifications, Skills &amp; Interests</h2>
+    <h2>Education</h2>
+    <div class="entry">
+        <div class="row"><span class="org">IIT Roorkee</span><span class="when">May 2022</span></div>
+        <div class="row"><span class="role">Bachelor of Technology, Biotechnology</span></div>
+        <ul>
+            <li><b>CGPA: 9.123,</b> Departmental Gold Medalist</li>
+            <li><b>Thesis Project</b>: Predicting the function of hypothetical proteins using Machine Learning</li>
+        </ul>
+    </div>
+
+    <h2>Skills &amp; Interests</h2>
     <ul>
-        <li><b>Certifications:</b> Deep Learning Specialization (Coursera), Kubernetes Hands-on (KodeKloud)</li>
-        <li><b>Modelling:</b> HuggingFace, Transformers, LLMs, Model Quantization (ONNX), XGBoost</li>
-        <li><b>MLOps:</b> Docker, Kubernetes, Helm Charts, Gitlab CI/CD, Grafana, AWS (S3, EC2), GCP, JIRA</li>
-        <li><b>Strengths:</b> Model Building and Deployment, Cost and Latency Optimization, ML Research and
-            Implementation</li>
+        <li><b>Languages:</b> Python, TypeScript, SQL</li>
+        <li><b>Backend and data:</b> Django, FastAPI, Celery, PostgreSQL, Redis, Kafka, pandas</li>
+        <li><b>Frontend and mobile:</b> React, React Native (Expo), Next.js</li>
+        <li><b>Infrastructure:</b> Docker, Kubernetes, Helm, nginx, GitHub Actions, GitLab CI, Datadog, Grafana, AWS, GCP</li>
+        <li><b>ML:</b> Transformers, LLMs (fine-tuning, vLLM), ONNX quantization, XGBoost</li>
         <li><b>Interests:</b> Weightlifting; Gaming; Trekking; Travelling; Economics</li>
     </ul>
 </body>
