@@ -61,6 +61,15 @@
     color: #C9C9D1;
 }
 
+.featuredCta {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-family: var(--font-body), sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+}
+
 /* Compact */
 
 .card {
